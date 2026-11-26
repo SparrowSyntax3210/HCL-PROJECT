@@ -1,0 +1,43 @@
+{
+  "spotify2023": {
+    "input_file": "data\\raw\\spotify-2023.csv",
+    "input_rows": 953,
+    "usable_rows": 953,
+    "unique_tracks": 949,
+    "duplicate_track_artist_rows": 4,
+    "missing_release_dates": 0,
+    "popularity_iqr_outliers": {},
+    "matched_tracks_in_final": 949
+  },
+  "genres": {
+    "input_file": "data\\raw\\spotify_tracks_genres.csv",
+    "input_rows": 114000,
+    "usable_rows": 109781,
+    "unique_tracks": 77557,
+    "duplicate_track_artist_rows": 32224,
+    "missing_release_dates": null,
+    "popularity_iqr_outliers": {
+      "popularity": 2
+    },
+    "matched_tracks_in_final": 77557
+  },
+  "spotify2024": {
+    "input_file": "data\\raw\\Most Streamed Spotify Songs 2024.csv",
+    "input_rows": 4600,
+    "usable_rows": 4595,
+    "unique_tracks": 4480,
+    "duplicate_track_artist_rows": 115,
+    "missing_release_dates": 0,
+    "popularity_iqr_outliers": {
+      "trackscore": 406,
+      "spotifypopularity": 336
+    },
+    "matched_tracks_in_final": 4480
+  },
+  "final": {
+    "rows": 81770,
+    "columns": 78,
+    "distinct_track_keys": 81770,
+    "rows_with_all_three_sources": 178
+  }
+}

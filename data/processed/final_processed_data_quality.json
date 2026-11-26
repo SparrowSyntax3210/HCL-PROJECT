@@ -1,0 +1,18 @@
+{
+  "input_file": "data\\processed\\final_spotify_tracks.csv",
+  "output_file": "data\\processed\\final_processed_data.csv",
+  "rows": 81770,
+  "columns": 40,
+  "duplicate_track_keys_removed": 0,
+  "rows_with_stream_counts": 4780,
+  "rows_with_genre": 77557,
+  "rows_with_audio_features": 78279,
+  "rows_with_release_year": 4872,
+  "rows_with_all_three_sources": 178,
+  "notes": [
+    "Spotify stream counts from 2023 and 2024 sources are retained in separate columns.",
+    "spotify_streams prefers the 2024 value and falls back to the 2023 value; do not add the two source columns together.",
+    "Audio features are normalized to 0..1; 2023 percentage fields are divided by 100.",
+    "Rows from unmatched datasets are retained, so many tracks will have missing values for some source-specific fields."
+  ]
+}
